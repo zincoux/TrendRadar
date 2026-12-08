@@ -141,6 +141,57 @@ rss:
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
 
+    # PS5 折腾版核心插件与资讯源
+    - id: "kstuff-ng"
+      name: "PS5 Kstuff-NG Releases"
+      url: "https://github.com/EchoStretch/kstuff-ng/releases.atom"
+      max_age_days: 14
+
+    - id: "kstuff-lite"
+      name: "PS5 Kstuff Lite Releases"
+      url: "https://github.com/EchoStretch/kstuff-lite/releases.atom"
+      max_age_days: 14
+
+    - id: "etahen"
+      name: "etaHEN 官方 Releases"
+      url: "https://github.com/etaHEN/etaHEN/releases.atom"
+      max_age_days: 14
+
+    - id: "etahen-unified"
+      name: "etaHEN 11.00-13.60 Unified Releases"
+      url: "https://github.com/GronedWaffel/etahen-11.00-13.60/releases.atom"
+      max_age_days: 14
+
+    - id: "onionhen"
+      name: "OnionHEN Releases"
+      url: "https://github.com/aydencharles/onionHEN/releases.atom"
+      max_age_days: 14
+
+    - id: "itemzflow"
+      name: "Itemzflow Releases"
+      url: "https://github.com/LightningMods/Itemzflow/releases.atom"
+      max_age_days: 14
+
+    - id: "shadowmountplus"
+      name: "ShadowMountPlus Releases"
+      url: "https://github.com/drakmor/ShadowMountPlus/releases.atom"
+      max_age_days: 14
+
+    - id: "ps5-ftpsrv"
+      name: "PS5 ftpsrv Releases"
+      url: "https://github.com/ps5-payload-dev/ftpsrv/releases.atom"
+      max_age_days: 14
+
+    - id: "ps5-websrv"
+      name: "PS5 websrv Releases"
+      url: "https://github.com/ps5-payload-dev/websrv/releases.atom"
+      max_age_days: 14
+
+    - id: "wololo-ps5"
+      name: "Wololo PS5 资讯"
+      url: "https://wololo.net/feed/"
+      max_age_days: 7
+
     # 自定义源示例
     # - id: "custom-feed"
     #   name: "自定义源"
