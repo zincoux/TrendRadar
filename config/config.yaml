@@ -197,6 +197,18 @@ rss:
       url: "https://github.com/codedogQBY/ReadAny/releases.atom"
       max_age_days: 30
 
+    - id: "xhs-61b4615d"
+      name: "小红书博主-61b4615d"
+      url: "https://erfoiwvw-rsshub.hf.space/xiaohongshu/user/61b4615d000000001000f429/notes"
+      enabled: true
+      max_age_days: 7
+
+    - id: "xhs-5ea52e28"
+      name: "小红书博主-5ea52e28"
+      url: "https://erfoiwvw-rsshub.hf.space/xiaohongshu/user/5ea52e280000000001009cf3/notes"
+      enabled: true
+      max_age_days: 7
+      
     # 自定义源示例
     # - id: "custom-feed"
     #   name: "自定义源"
@@ -342,14 +354,14 @@ display:
 
     rss: true                         # RSS 订阅区域（true=显示并分析, false=隐藏并跳过分析）
     web_search: true                  # 联网搜索区域（true=显示, false=隐藏）
-    standalone: false                 # 独立展示区：完整热榜/RSS，不受关键词过滤（true=显示, false=隐藏）
+    standalone: true                 # 独立展示区：完整热榜/RSS，不受关键词过滤（true=显示, false=隐藏）
     ai_analysis: true                 # AI 分析区域（true=显示, false=隐藏）
 
   # 独立展示区：将指定平台/RSS 完整展示，不受关键词过滤
   # 推送展示由 regions.standalone 控制，AI 分析由 ai_analysis.include_standalone 控制
   standalone:
-    platforms: ["zhihu", "wallstreetcn-hot"]     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
-    rss_feeds: []                                # RSS 源 ID 列表（如 ["hacker-news"]）
+    platforms: []     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
+    rss_feeds: ["xhs-61b4615d", "xhs-5ea52e28"]                                # RSS 源 ID 列表（如 ["hacker-news"]）
     max_items: 20                                # 每个源最多展示条数（0=不限制）
 
 
