@@ -21,3 +21,6 @@ PS5越狱
 /shadowmount/
 /ftpsrv|websrv|elfldr|libfuse/
 /backport|fpkg/
+
+[ReadAny 开源阅读器更新]
+/readany/
